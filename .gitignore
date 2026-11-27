@@ -1,0 +1,8 @@
+# 用户配置：包含 API Key，绝不提交
+config.json
+*.local.json
+
+# 运行时
+node_modules/
+*.log
+.DS_Store

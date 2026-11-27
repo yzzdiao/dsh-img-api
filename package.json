@@ -1,0 +1,29 @@
+{
+  "name": "dsh-img-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "dsh-go 第三方生图插件：面板配置任意 OpenAI 兼容 API（多服务商、自动拉模型列表），对话里说一句话即可生图，图片内联显示。",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "第三方生图", "en": "Custom Image API" },
+    "icon": "generate-image",
+    "contributes": {
+      "composer.actions": [
+        { "id": "open", "label": { "zh": "生图设置", "en": "Image API" }, "icon": "generate-image" }
+      ],
+      "panels": [
+        { "id": "main", "title": "第三方生图", "icon": "generate-image", "placement": ["session.tab", "features", "chat.panel"] }
+      ]
+    }
+  }
+}
